@@ -1,5 +1,10 @@
 # omnibuf-wireshark
 
+[![CI](https://github.com/omnibuf/omnibuf-wireshark/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/omnibuf/omnibuf-wireshark/actions/workflows/ci.yml?query=branch%3Amain)
+[![OmniBuf Spec: v1 DRAFT-1](https://img.shields.io/badge/OmniBuf%20Spec-v1%20DRAFT--1-FF4F18)](https://omnibuf.com/spec)
+[![License: Apache-2.0](https://img.shields.io/badge/License-Apache--2.0-blue.svg)](./LICENSE)
+[![Website](https://img.shields.io/badge/website-omnibuf.com-111111?style=flat&labelColor=111111&color=D4FF33)](https://omnibuf.com/tooling/traffic)
+
 Wireshark, `tshark`, and `termshark` Lua 5.4 dissector for the OmniBuf wire format.
 
 ## Features
@@ -74,3 +79,7 @@ python3 tests/test_tshark.py
 # Cross-language TIER_BLIND conformance runner (from omnibuf-go)
 ../omnibuf-go/bin/conformance-runner -tier blind lua conformance.lua
 ```
+
+## License
+
+Apache-2.0. See [LICENSE](./LICENSE).
