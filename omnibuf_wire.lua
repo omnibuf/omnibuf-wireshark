@@ -1,5 +1,5 @@
 -- omnibuf_wire.lua
--- Pure Lua 5.4 OmniBuf v1 DRAFT-1 wire decoder and cursor.
+-- Pure Lua 5.4 OmniBuf v1 wire decoder and cursor.
 -- Decoupled from Wireshark's API so unit tests and conformance vectors
 -- run directly with a standard `lua` 5.4 binary.
 
